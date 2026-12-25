@@ -690,8 +690,9 @@
     ],
     "articles": [],
     "judgmentUpdateStatus": {
-        "ok": true,
+        "ok": false,
         "source": "司法院裁判書系統",
-        "checkedAt": "2026-12-25T03:46:24.118465+08:00"
+        "error": "HTTPSConnectionPool(host='judgment.judicial.gov.tw', port=443): Max retries exceeded with url: /FJUD/default.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='judgment.judicial.gov.tw', port=443) at 0x7f6398a56e10>, 'Connection to judgment.judicial.gov.tw timed out. (connect timeout=15)'))",
+        "checkedAt": "2026-12-26T03:32:40.986679+08:00"
     }
 }
