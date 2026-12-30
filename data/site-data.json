@@ -1,5 +1,5 @@
 {
-    "lastUpdated": "2026-12-30T05:02:48.201974+08:00",
+    "lastUpdated": "2026-12-31T04:31:49.772656+08:00",
     "stats": {
         "totalCases": 560,
         "legalAidCases": 230,
@@ -697,6 +697,6 @@
     "judgmentUpdateStatus": {
         "ok": true,
         "source": "司法院裁判書系統",
-        "checkedAt": "2026-12-30T05:03:11.896211+08:00"
+        "checkedAt": "2026-12-31T04:32:12.682712+08:00"
     }
 }
